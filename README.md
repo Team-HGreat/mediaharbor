@@ -11,7 +11,9 @@ MediaHarbor liest deine Ordner ein, erkennt, was drin ist, und schlägt saubere 
 
 - **Ordnerstruktur:** Die App schlägt passende Ordner für deine Sammlung vor (Interpreten und Alben, Filme, Reisen und Ereignisse, Rechnungen und Verträge …), hält Filmreihen zusammen, sortiert Filme auf Wunsch nach Genre, zeigt den Ordnerbaum, legt ihn an und sortiert auf Wunsch neue Dateien aus einem Eingangsordner selbst ein – alles auf deinem Rechner berechnet
 - **Sortieren & Umbenennen** nach Vorlagen, kopieren oder verschieben – mit Vorschau, Protokoll und Rückgängig. Vorhandene Dateien werden nie überschrieben
-- **Musik:** Tag-Editor, Cover, Tags aus dem Dateinamen, Suche bei MusicBrainz, Erkennung am Klang (AcoustID)
+- **Löschen und Speichern unter** in allen Bereichen; Gelöschtes lässt sich zurückholen
+- **Dateiname aus den Tags** und Tags aus dem Dateinamen, für Musik und Videos
+- **Musik:** Tag-Editor, Cover, Suche bei MusicBrainz, Erkennung am Klang (AcoustID)
 - **Videos:** Filme, Serien, Dokumentationen und eigene Aufnahmen getrennt, Suche bei TMDb, Tags, Umwandeln und Verkleinern; Untertitel wandern mit
 - **Fotos:** Bearbeiten mit Autokorrektur, Filtern, Reglern, Drehen und Zuschneiden, auch mehrere auf einmal; iPhone-Fotos (HEIC); Datum, Schlagwörter und Ort
 - **Personen:** Gesichter suchen, ähnliche zusammenlegen und benennen – läuft nur auf deinem Rechner
