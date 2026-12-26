@@ -14,6 +14,7 @@ MediaHarbor liest deine Ordner ein, erkennt, was drin ist, und schlägt saubere 
 - **Löschen und Speichern unter** in allen Bereichen; Gelöschtes lässt sich zurückholen
 - **Dateiname aus den Tags** und Tags aus dem Dateinamen, für Musik und Videos
 - **Musik:** Tag-Editor, Cover, Suche bei MusicBrainz, Erkennung am Klang (AcoustID)
+- **Doppelte Musik** finden und nach Regeln löschen: beste Qualität behalten, ganze Alben behalten, Live-Fassungen, geschützte Ordner – mit Vorschau und Rückgängig
 - **Videos:** Filme, Serien, Dokumentationen und eigene Aufnahmen getrennt, Suche bei TMDb, Tags, Umwandeln und Verkleinern; Untertitel wandern mit
 - **Fotos:** Bearbeiten mit Autokorrektur, Filtern, Reglern, Drehen und Zuschneiden, auch mehrere auf einmal; iPhone-Fotos (HEIC); Datum, Schlagwörter und Ort
 - **Personen:** Gesichter suchen, ähnliche zusammenlegen und benennen – läuft nur auf deinem Rechner
